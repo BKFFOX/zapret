@@ -1,0 +1,40 @@
+﻿Запрет 4.0.1 • Источники и изменения
+
+https://github.com/bol-van/zapret/tree/5fa754d03113d290e6ce30dc9d0d08aa9d481612
+Ядро winws из v72.13. Релиз проверен по SHA-256.
+
+https://github.com/bol-van/zapret-win-bundle/tree/12ca9245f2bac518ad412268e1387698f12e89d5
+Сверены состав Windows-комплекта и сборка winws2. Утилиты диагностики Cygwin отдельно не ставятся.
+
+https://github.com/basil00/WinDivert/tree/f71a360cb0f0d75b9ead41a2a5d052613aae6db8
+Сверены драйвер и библиотека x64 2.2.2-A для первого ядра. Второе использует DLL из zapret2.
+
+https://github.com/Priler/bat_autorunner/tree/b7d6b4df57526cbc3cd44236b112d6c53f672d41
+Изучен запуск службы. Собственное управление через Windows SCM.
+
+https://github.com/Priler/zapret_preconfigs_tester/tree/27a2d9f36b60117fd9947bdb1ec340cdf10c7c96
+Изучен механизм перебора. В сборке собственная проверка HTTPS и сравнение с исходной сетью.
+
+https://github.com/Priler/zapret_domains_selector/tree/7bb44b6ba6601dd4c250aa105e197babb5c03df1
+Изучено объединение списков. Реализованы отдельные личные домены и исключения.
+
+https://github.com/Flowseal/zapret-discord-youtube/tree/88eb5d4a216c6d68ca3acd23a331038b52d3b889
+Из пакета 2.0.0 адаптированы 24 стратегии, образцы пакетов, blobs.lua и списки. Не импортированы сторонние служебные BAT и необязательная настройка YoutubeWS.
+
+https://github.com/Priler/discordfix_autoupdate/tree/4883bece2f8ded6c3aaa99fe33b864e70edba679
+Изучена проверка версии. Вместо загрузки чужой сборки используются API релизов.
+
+https://github.com/V3nilla/IPSets-For-Bypass-in-Russia/tree/73f972fdaa9014caf3b2104f6659bb656c540179
+Включены сети из ipset-all.txt. Выключатель действует только на правила с этим файлом.
+
+https://github.com/Priler/AlbanianVirus/tree/a79a5ba47b55d7bd0239d1783542d7771184853f
+Проверен только исходный текст. Не включён.
+
+https://github.com/bol-van/zapret2/releases/tag/v1.0.9
+Второе ядро и основные библиотеки Lua.
+https://api.cloudflare.com/client/v4/ips
+Сети Cloudflare.
+
+6-zip   SHA-256   d684dd566ff286a4c4fc5615e06455058859f01e98142e2853468a9509ac3d70
+z2.zip   SHA-256   e0c9bcc6044e285717bab15a2d32f9cb2ea1c266f51bcea03277d6509e47789f
+official.zip   SHA-256   c493e33a0dc4eba23a8686efdaba55f59755ad6ade3564aebd9d13f4c65e2e0c
