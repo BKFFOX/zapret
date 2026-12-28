@@ -1,0 +1,21 @@
+name: Запрет 4.0 Beta
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-4-beta.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e05e821d8b205c243d0a2b68b5ce724713b24d90
+          persist-credentials: false
+      - run: sha256sum --check SHA256SUMS.txt
+      - name: Опубликовать предварительный выпуск
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v4.0.0-beta Zapret-4.0-beta.zip SHA256SUMS.txt --target e05e821d8b205c243d0a2b68b5ce724713b24d90 --title "Запрет 4.0 Beta · Автоподбор профилей для Windows" --notes-file RELEASE.md --prerelease
